@@ -26,9 +26,10 @@ figures/
 *.bbl
 *.blg
 
-# paper sources, notes, and run reports are kept locally
+# paper sources, notes, run reports, and the thesis code are kept locally
 paper/
 docs/
+thesis/
 
 # narration script written next to the video
 media/*_script.md

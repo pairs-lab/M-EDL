@@ -149,7 +149,6 @@ Implementation notes:
 - The keys `g0`, `g`, `b0`, and `b1` in the result files are the symbols g<sub>0</sub>, g<sub>1</sub> to
   g<sub>5</sub>, β<sub>0</sub>, and β<sub>1</sub> of the paper.
 - `perturbed` images belong to the fit, and `corrupted` images (CIFAR-10-C) belong to the test.
-- [`thesis/`](thesis/) holds the code of the bachelor thesis from which this project started.
 
 ## Acknowledgement
 
