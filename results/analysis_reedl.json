@@ -1,0 +1,1866 @@
+{
+ "prior strength, percentiles 1, 25, 50, 75, 99": {
+  "clean": [
+   0.5430509980916977,
+   0.9216599196195603,
+   1.3135424435138703,
+   2.3069780349731444,
+   6.9339658288955714
+  ],
+  "severity 1": [
+   0.556645820915699,
+   0.9974448889493942,
+   1.5226338744163512,
+   2.7383188724517824,
+   7.501547314643868
+  ],
+  "severity 2": [
+   0.597772300183773,
+   1.14641253054142,
+   1.881909930706024,
+   3.3582212686538697,
+   8.743926940917975
+  ],
+  "severity 3": [
+   0.6370827255249023,
+   1.3110831677913666,
+   2.3127152562141418,
+   4.031480538845062,
+   10.956961463928241
+  ],
+  "severity 4": [
+   0.6790601083636284,
+   1.5504815101623535,
+   2.8986847162246705,
+   5.023596978187561,
+   14.64099330615999
+  ],
+  "severity 5": [
+   0.7329592570662499,
+   1.9516115307807922,
+   3.6969714879989626,
+   6.707851600646973,
+   22.458379917144793
+  ],
+  "svhn": [
+   1.8415849401950837,
+   5.2384309530258175,
+   7.20386323928833,
+   9.52799379825592,
+   17.799613458633402
+  ],
+  "c100": [
+   0.8875041918754578,
+   2.642226052284241,
+   3.85261812210083,
+   5.690861999988556,
+   19.00342819404603
+  ]
+ },
+ "network": {
+  "clean": [
+   {
+    "evidence": 91.42106931357871,
+    "novelty": 0.2951132043052068,
+    "ideal": 7.828541714130223,
+    "chosen": 0.8,
+    "accuracy": 0.4405897658282741,
+    "images": 1153,
+    "confidence": 0.6788219861864252,
+    "lowest Brier score at": 6.93357869993807,
+    "confidence there": 0.4592926721951846
+   },
+   {
+    "evidence": 179.48784403945984,
+    "novelty": 0.22681417860571818,
+    "ideal": 9.66562598186428,
+    "chosen": 0.8,
+    "accuracy": 0.5859130928713434,
+    "images": 3521,
+    "confidence": 0.8145881263749636,
+    "lowest Brier score at": 8.732000377381445,
+    "confidence there": 0.6027388509905294
+   },
+   {
+    "evidence": 354.89924892843703,
+    "novelty": 0.03057254472113737,
+    "ideal": 9.060839950468798,
+    "chosen": 0.8,
+    "accuracy": 0.7724394785847299,
+    "images": 8055,
+    "confidence": 0.9262383380574696,
+    "lowest Brier score at": 8.443190824332307,
+    "confidence there": 0.781878030795532
+   },
+   {
+    "evidence": 708.9098491826304,
+    "novelty": -0.338921263401315,
+    "ideal": 3.24292504651309,
+    "chosen": 0.8,
+    "accuracy": 0.9558479206154532,
+    "images": 17938,
+    "confidence": 0.9854760419524073,
+    "lowest Brier score at": 3.4728283811827665,
+    "confidence there": 0.9531650313501168
+   },
+   {
+    "evidence": 1277.8691353663876,
+    "novelty": -0.58092592522226,
+    "ideal": 0.5606859855318702,
+    "chosen": 0.8,
+    "accuracy": 0.9958021851638873,
+    "images": 17390,
+    "confidence": 0.994107375957386,
+    "lowest Brier score at": 0.5969007336453801,
+    "confidence there": 0.9955452885143719
+   },
+   {
+    "evidence": 2177.2485395385565,
+    "novelty": -0.6568098857199615,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 1738,
+    "confidence": 0.9966877884843078,
+    "lowest Brier score at": 1.0003363984191585e-05,
+    "confidence there": 0.9999999584289447
+   }
+  ],
+  "severity 1": [
+   {
+    "evidence": 47.43370941147639,
+    "novelty": 0.32060664098581515,
+    "ideal": 5.552231467550645,
+    "chosen": 0.8,
+    "accuracy": 0.33650039588281866,
+    "images": 1263,
+    "confidence": 0.5360778153638768,
+    "lowest Brier score at": 5.051909507550721,
+    "confidence there": 0.34841282601817064
+   },
+   {
+    "evidence": 91.46780214063782,
+    "novelty": 0.31690523869919357,
+    "ideal": 8.882439174438701,
+    "chosen": 0.8,
+    "accuracy": 0.42298019490726185,
+    "images": 6362,
+    "confidence": 0.6822846835304428,
+    "lowest Brier score at": 7.786675666106982,
+    "confidence there": 0.4435822828157714
+   },
+   {
+    "evidence": 178.35106573634113,
+    "novelty": 0.25252355487959877,
+    "ideal": 10.872003332935636,
+    "chosen": 0.8,
+    "accuracy": 0.5627021988265614,
+    "images": 18237,
+    "confidence": 0.8114002507889777,
+    "lowest Brier score at": 10.050128044422722,
+    "confidence there": 0.5761853629929196
+   },
+   {
+    "evidence": 351.3762817211335,
+    "novelty": 0.05831504864867138,
+    "ideal": 9.798669004876675,
+    "chosen": 0.8,
+    "accuracy": 0.762150502402796,
+    "images": 36624,
+    "confidence": 0.9286354208513059,
+    "lowest Brier score at": 9.461851380323662,
+    "confidence there": 0.7671380822076613
+   },
+   {
+    "evidence": 700.2648927453332,
+    "novelty": -0.3146309943297955,
+    "ideal": 3.7841772672450977,
+    "chosen": 0.8,
+    "accuracy": 0.9490523564011328,
+    "images": 68855,
+    "confidence": 0.985392467379295,
+    "lowest Brier score at": 3.9622631420898253,
+    "confidence there": 0.9469810950309626
+   },
+   {
+    "evidence": 1262.0295935106506,
+    "novelty": -0.5720871288267422,
+    "ideal": 0.524209392477212,
+    "chosen": 0.8,
+    "accuracy": 0.9961051252184042,
+    "images": 54944,
+    "confidence": 0.994128460682418,
+    "lowest Brier score at": 0.5739320111203472,
+    "confidence there": 0.9957480848079315
+   },
+   {
+    "evidence": 2151.7276660656494,
+    "novelty": -0.648062475135465,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 3596,
+    "confidence": 0.9966508792399218,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9999999579759339
+   }
+  ],
+  "severity 2": [
+   {
+    "evidence": 47.2205039062765,
+    "novelty": 0.3693622302855379,
+    "ideal": 6.495665808158356,
+    "chosen": 0.8,
+    "accuracy": 0.31632047477744807,
+    "images": 1685,
+    "confidence": 0.5359580194803351,
+    "lowest Brier score at": 5.6983500862559024,
+    "confidence there": 0.33264894151473506
+   },
+   {
+    "evidence": 91.6199012867032,
+    "novelty": 0.36471627347002916,
+    "ideal": 10.584500808979314,
+    "chosen": 0.8,
+    "accuracy": 0.3925143953934741,
+    "images": 8336,
+    "confidence": 0.6759097559598269,
+    "lowest Brier score at": 9.549238508449207,
+    "confidence there": 0.40846718952226146
+   },
+   {
+    "evidence": 177.21914805023917,
+    "novelty": 0.3093462611077652,
+    "ideal": 13.502849686266773,
+    "chosen": 0.8,
+    "accuracy": 0.5215616228629752,
+    "images": 23514,
+    "confidence": 0.8083824607299315,
+    "lowest Brier score at": 12.37072166265377,
+    "confidence there": 0.5372150194391704
+   },
+   {
+    "evidence": 349.1042765888282,
+    "novelty": 0.11412369968868939,
+    "ideal": 11.583795250607201,
+    "chosen": 0.8,
+    "accuracy": 0.7345118277561123,
+    "images": 42823,
+    "confidence": 0.9266188140457635,
+    "lowest Brier score at": 11.153342565952428,
+    "confidence there": 0.7404138964910236
+   },
+   {
+    "evidence": 692.8398865591764,
+    "novelty": -0.2631861952250018,
+    "ideal": 4.601932165590818,
+    "chosen": 0.8,
+    "accuracy": 0.9390163453785825,
+    "images": 68215,
+    "confidence": 0.985235072005699,
+    "lowest Brier score at": 4.821161021995859,
+    "confidence there": 0.9365029906002662
+   },
+   {
+    "evidence": 1241.385703462815,
+    "novelty": -0.5295796871816209,
+    "ideal": 0.6109192270289554,
+    "chosen": 0.8,
+    "accuracy": 0.9954742772697885,
+    "images": 43308,
+    "confidence": 0.9940988925268804,
+    "lowest Brier score at": 0.6701170647504263,
+    "confidence there": 0.9950432009767646
+   },
+   {
+    "evidence": 2137.696530394942,
+    "novelty": -0.6073157576770496,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 1974,
+    "confidence": 0.9966299010640934,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9999999577117823
+   }
+  ],
+  "severity 3": [
+   {
+    "evidence": 47.388415306898715,
+    "novelty": 0.42177987981360937,
+    "ideal": 7.668310371200306,
+    "chosen": 0.8,
+    "accuracy": 0.29524772497472196,
+    "images": 1978,
+    "confidence": 0.5333223100872692,
+    "lowest Brier score at": 7.02197812950221,
+    "confidence there": 0.30584092474597396
+   },
+   {
+    "evidence": 91.52632600715518,
+    "novelty": 0.42748650949872324,
+    "ideal": 12.100993937654152,
+    "chosen": 0.8,
+    "accuracy": 0.37048987973012615,
+    "images": 10227,
+    "confidence": 0.6735006107836771,
+    "lowest Brier score at": 10.842640113780341,
+    "confidence there": 0.38727712542218984
+   },
+   {
+    "evidence": 177.4531122071785,
+    "novelty": 0.37681640899323543,
+    "ideal": 16.446091784271506,
+    "chosen": 0.8,
+    "accuracy": 0.48493054334446983,
+    "images": 28435,
+    "confidence": 0.8065953951338023,
+    "lowest Brier score at": 15.038822515861176,
+    "confidence there": 0.501227925495112
+   },
+   {
+    "evidence": 346.5994764061622,
+    "novelty": 0.18434196247293907,
+    "ideal": 13.946904250917605,
+    "chosen": 0.8,
+    "accuracy": 0.7019487396737979,
+    "images": 47210,
+    "confidence": 0.9253845839233916,
+    "lowest Brier score at": 13.440826751112203,
+    "confidence there": 0.7082410565527532
+   },
+   {
+    "evidence": 685.8625577346888,
+    "novelty": -0.206867895786088,
+    "ideal": 5.6487706556906625,
+    "chosen": 0.8,
+    "accuracy": 0.9266450751354587,
+    "images": 65149,
+    "confidence": 0.985271097915611,
+    "lowest Brier score at": 5.954369636868386,
+    "confidence there": 0.9232176146836706
+   },
+   {
+    "evidence": 1230.7676787541293,
+    "novelty": -0.48516877008339027,
+    "ideal": 0.9262199695729008,
+    "chosen": 0.8,
+    "accuracy": 0.9931149298795112,
+    "images": 35439,
+    "confidence": 0.9940380487701663,
+    "lowest Brier score at": 1.0014024068285972,
+    "confidence there": 0.9925660077772225
+   },
+   {
+    "evidence": 2135.8579849627245,
+    "novelty": -0.5709975288383922,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 1407,
+    "confidence": 0.9966266533901873,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9999999576708477
+   }
+  ],
+  "severity 4": [
+   {
+    "evidence": 47.4185512652652,
+    "novelty": 0.5140087986540529,
+    "ideal": 9.534380628926908,
+    "chosen": 0.8,
+    "accuracy": 0.2675947409126063,
+    "images": 2586,
+    "confidence": 0.5268959929010825,
+    "lowest Brier score at": 8.712442731357127,
+    "confidence there": 0.2777028685126397
+   },
+   {
+    "evidence": 91.48037946356565,
+    "novelty": 0.5072651840797968,
+    "ideal": 15.803808457467019,
+    "chosen": 0.8,
+    "accuracy": 0.32967460688151956,
+    "images": 12846,
+    "confidence": 0.6705229007172157,
+    "lowest Brier score at": 14.035261366351406,
+    "confidence there": 0.3469530312595165
+   },
+   {
+    "evidence": 176.5122964178577,
+    "novelty": 0.4609609823097036,
+    "ideal": 19.753444337809558,
+    "chosen": 0.8,
+    "accuracy": 0.4491123737745459,
+    "images": 33967,
+    "confidence": 0.8035873347430501,
+    "lowest Brier score at": 18.14149151203615,
+    "confidence there": 0.4646080569808485
+   },
+   {
+    "evidence": 343.81182383150997,
+    "novelty": 0.2649952595367432,
+    "ideal": 17.63265485267347,
+    "chosen": 0.8,
+    "accuracy": 0.6573969563694392,
+    "images": 51386,
+    "confidence": 0.9238270514311109,
+    "lowest Brier score at": 17.03751796736299,
+    "confidence there": 0.6637917783907834
+   },
+   {
+    "evidence": 679.2507686901871,
+    "novelty": -0.139986059138962,
+    "ideal": 7.415320514779005,
+    "chosen": 0.8,
+    "accuracy": 0.9061746060797657,
+    "images": 60101,
+    "confidence": 0.9848605990240957,
+    "lowest Brier score at": 7.8024054419028,
+    "confidence there": 0.9020148398290422
+   },
+   {
+    "evidence": 1220.6520284505432,
+    "novelty": -0.4366874964750717,
+    "ideal": 1.2197551615082258,
+    "chosen": 0.8,
+    "accuracy": 0.9909292193414756,
+    "images": 28002,
+    "confidence": 0.99401547383981,
+    "lowest Brier score at": 1.3237293865996453,
+    "confidence there": 0.9901681242958454
+   },
+   {
+    "evidence": 2127.737756665163,
+    "novelty": -0.5332647247161842,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 942,
+    "confidence": 0.9966159041864094,
+    "lowest Brier score at": 1.0033690811377896e-05,
+    "confidence there": 0.9999999573949552
+   }
+  ],
+  "severity 5": [
+   {
+    "evidence": 48.04855679596734,
+    "novelty": 0.696896437342452,
+    "ideal": 17.29655015066362,
+    "chosen": 0.8,
+    "accuracy": 0.20980788675429726,
+    "images": 3956,
+    "confidence": 0.5262059700811158,
+    "lowest Brier score at": 14.228553194240758,
+    "confidence there": 0.2273310999518207
+   },
+   {
+    "evidence": 90.73761465147413,
+    "novelty": 0.6523434489436774,
+    "ideal": 22.222004700351544,
+    "chosen": 0.8,
+    "accuracy": 0.28035516093229745,
+    "images": 18020,
+    "confidence": 0.6648085722971504,
+    "lowest Brier score at": 19.90175236212048,
+    "confidence there": 0.29461887009954646
+   },
+   {
+    "evidence": 174.779722362613,
+    "novelty": 0.5560943339077675,
+    "ideal": 25.409311941703113,
+    "chosen": 0.8,
+    "accuracy": 0.4003311994858993,
+    "images": 40459,
+    "confidence": 0.7987664048282545,
+    "lowest Brier score at": 23.697491682240308,
+    "confidence there": 0.4126301275083266
+   },
+   {
+    "evidence": 341.16776037085623,
+    "novelty": 0.35295179441798946,
+    "ideal": 22.807125021126048,
+    "chosen": 0.8,
+    "accuracy": 0.604611474892875,
+    "images": 53909,
+    "confidence": 0.921588021349249,
+    "lowest Brier score at": 22.143417336653528,
+    "confidence there": 0.6104998608823546
+   },
+   {
+    "evidence": 671.5521402934918,
+    "novelty": -0.0635164683871677,
+    "ideal": 9.903283463595555,
+    "chosen": 0.8,
+    "accuracy": 0.8785877812044728,
+    "images": 52853,
+    "confidence": 0.9842195461239339,
+    "lowest Brier score at": 10.361327540046164,
+    "confidence there": 0.8739545332811864
+   },
+   {
+    "evidence": 1204.7019522034825,
+    "novelty": -0.3829026932116968,
+    "ideal": 1.8019722024061477,
+    "chosen": 0.8,
+    "accuracy": 0.9864931969411064,
+    "images": 20138,
+    "confidence": 0.9939116243666538,
+    "lowest Brier score at": 1.929946456087275,
+    "confidence there": 0.9855547697118116
+   }
+  ],
+  "all": [
+   {
+    "evidence": 47.59207723711015,
+    "novelty": 0.5154639295969287,
+    "ideal": 9.615877641318617,
+    "chosen": 0.8,
+    "accuracy": 0.26831989016646646,
+    "images": 11654,
+    "confidence": 0.5303380029396454,
+    "lowest Brier score at": 8.519259406245622,
+    "confidence there": 0.28204635440804193
+   },
+   {
+    "evidence": 91.27066412903379,
+    "novelty": 0.4924162957662249,
+    "ideal": 14.400974006818478,
+    "chosen": 0.8,
+    "accuracy": 0.3432670694015173,
+    "images": 56944,
+    "confidence": 0.6715200729535581,
+    "lowest Brier score at": 12.883118028485748,
+    "confidence there": 0.35980974748318095
+   },
+   {
+    "evidence": 176.62421792973635,
+    "novelty": 0.41549897530130814,
+    "ideal": 17.551819944213342,
+    "chosen": 0.8,
+    "accuracy": 0.4714007007216488,
+    "images": 148133,
+    "confidence": 0.8048325314481016,
+    "lowest Brier score at": 16.188383067678913,
+    "confidence there": 0.4861474138464745
+   },
+   {
+    "evidence": 346.2152535371609,
+    "novelty": 0.20256167579024104,
+    "ideal": 15.073964462004943,
+    "chosen": 0.8,
+    "accuracy": 0.6879091026511727,
+    "images": 240007,
+    "confidence": 0.924943283549946,
+    "lowest Brier score at": 14.570790752705882,
+    "confidence there": 0.6938791797886934
+   },
+   {
+    "evidence": 687.960956366518,
+    "novelty": -0.21297497720366465,
+    "ideal": 5.875945991914721,
+    "chosen": 0.8,
+    "accuracy": 0.9240643509220651,
+    "images": 333111,
+    "confidence": 0.9850589362409286,
+    "lowest Brier score at": 6.201000144445188,
+    "confidence there": 0.9204528663225154
+   },
+   {
+    "evidence": 1241.571250123612,
+    "novelty": -0.5100014952917143,
+    "ideal": 0.8490138802226623,
+    "chosen": 0.8,
+    "accuracy": 0.9937105024068748,
+    "images": 199221,
+    "confidence": 0.9940663095231518,
+    "lowest Brier score at": 0.9254022266151837,
+    "confidence there": 0.9931565558446465
+   },
+   {
+    "evidence": 2146.8858077960135,
+    "novelty": -0.6131619526494968,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 10116,
+    "confidence": 0.9966435168794469,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9999999578832165
+   }
+  ]
+ },
+ "M-EDL": {
+  "clean": [
+   {
+    "evidence": 2329.184508453863,
+    "novelty": -0.8371119071165809,
+    "ideal": 0.129521913465112,
+    "chosen": 0.6084186225701936,
+    "accuracy": 0.9974174506548608,
+    "images": 5421,
+    "confidence": 0.9952330268259115,
+    "lowest Brier score at": 0.23728862897736971,
+    "confidence there": 0.9969794759915775
+   },
+   {
+    "evidence": 2028.6767643141325,
+    "novelty": -0.6192934279013005,
+    "ideal": 0.0,
+    "chosen": 0.8594996035345226,
+    "accuracy": 0.992511862396204,
+    "images": 13488,
+    "confidence": 0.9880363839014642,
+    "lowest Brier score at": 0.08388278083490167,
+    "confidence there": 0.9919246402857892
+   },
+   {
+    "evidence": 1609.4746498268712,
+    "novelty": -0.38367527630850734,
+    "ideal": 0.0,
+    "chosen": 1.278425537639586,
+    "accuracy": 0.9711974397724242,
+    "images": 11249,
+    "confidence": 0.9626689579535987,
+    "lowest Brier score at": 0.33904605265412024,
+    "confidence there": 0.9683654257813752
+   },
+   {
+    "evidence": 1096.8580781214557,
+    "novelty": -0.1305984374032389,
+    "ideal": 0.0,
+    "chosen": 1.9405579990027646,
+    "accuracy": 0.900323947171692,
+    "images": 8026,
+    "confidence": 0.8755321572685479,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.8905440019011894
+   },
+   {
+    "evidence": 699.539048651195,
+    "novelty": 0.11866396091442025,
+    "ideal": 0.0,
+    "chosen": 2.951787057691425,
+    "accuracy": 0.7487466823945739,
+    "images": 6782,
+    "confidence": 0.7041133597579359,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.7307373525355111
+   },
+   {
+    "evidence": 509.29545336655906,
+    "novelty": 0.3539572976684383,
+    "ideal": 0.0,
+    "chosen": 4.404944869325196,
+    "accuracy": 0.637563166760247,
+    "images": 3562,
+    "confidence": 0.5640952735229657,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.6045991707983117
+   },
+   {
+    "evidence": 450.1205566145982,
+    "novelty": 0.5918481996580878,
+    "ideal": 0.0,
+    "chosen": 6.656327975114875,
+    "accuracy": 0.5897714907508161,
+    "images": 919,
+    "confidence": 0.4805657092941226,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.5367826208270428
+   }
+  ],
+  "severity 1": [
+   {
+    "evidence": 2554.3063843642453,
+    "novelty": -1.0492703628115554,
+    "ideal": 0.0,
+    "chosen": 0.43455974471501013,
+    "accuracy": 1.0,
+    "images": 1011,
+    "confidence": 0.997685384598675,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.999576432184076
+   },
+   {
+    "evidence": 2267.8337850537655,
+    "novelty": -0.8383950511665745,
+    "ideal": 0.02125182914695642,
+    "chosen": 0.6100515967592641,
+    "accuracy": 0.9977269934881435,
+    "images": 16278,
+    "confidence": 0.9950303037360582,
+    "lowest Brier score at": 0.1058773164780435,
+    "confidence there": 0.9973743321804353
+   },
+   {
+    "evidence": 1952.8960889467446,
+    "novelty": -0.6172670004882351,
+    "ideal": 0.17031656190250713,
+    "chosen": 0.8653547990372413,
+    "accuracy": 0.9908863978899773,
+    "images": 42464,
+    "confidence": 0.9872628073608462,
+    "lowest Brier score at": 0.37094408410979235,
+    "confidence there": 0.9899135512705282
+   },
+   {
+    "evidence": 1550.9333004521927,
+    "novelty": -0.38005228540115604,
+    "ideal": 0.3498607662503559,
+    "chosen": 1.28374482211293,
+    "accuracy": 0.967092089073319,
+    "images": 41449,
+    "confidence": 0.9612400194083259,
+    "lowest Brier score at": 0.8576664101308086,
+    "confidence there": 0.9640435314817006
+   },
+   {
+    "evidence": 1050.9126761673174,
+    "novelty": -0.1269969105965643,
+    "ideal": 0.2717703901125929,
+    "chosen": 1.949782346829071,
+    "accuracy": 0.8825453100644886,
+    "images": 32719,
+    "confidence": 0.8691907446010452,
+    "lowest Brier score at": 0.7874378088016085,
+    "confidence there": 0.8784234735119408
+   },
+   {
+    "evidence": 663.4004383082885,
+    "novelty": 0.12296709398566796,
+    "ideal": 0.0,
+    "chosen": 2.96113341455542,
+    "accuracy": 0.7335735342286276,
+    "images": 30530,
+    "confidence": 0.6930141194206825,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.7205915902696983
+   },
+   {
+    "evidence": 485.30016454435514,
+    "novelty": 0.35758638263910936,
+    "ideal": 0.0,
+    "chosen": 4.421132889424222,
+    "accuracy": 0.6050227145117656,
+    "images": 19591,
+    "confidence": 0.5457535273727074,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.5867118034333464
+   },
+   {
+    "evidence": 423.1709197553656,
+    "novelty": 0.5876732569818173,
+    "ideal": 0.0,
+    "chosen": 6.5684298799142375,
+    "accuracy": 0.5520278574354772,
+    "images": 4882,
+    "confidence": 0.4628463088556529,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.5183480250691876
+   },
+   {
+    "evidence": 426.9139183607971,
+    "novelty": 0.8469017368387168,
+    "ideal": 0.0,
+    "chosen": 9.860280480182954,
+    "accuracy": 0.5293427230046949,
+    "images": 852,
+    "confidence": 0.43059173708809834,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.506847672500707
+   }
+  ],
+  "severity 2": [
+   {
+    "evidence": 2205.6878310615143,
+    "novelty": -0.8339430653752379,
+    "ideal": 0.05392294440373461,
+    "chosen": 0.6114181366690636,
+    "accuracy": 0.9975124378109452,
+    "images": 10050,
+    "confidence": 0.9948754011364298,
+    "lowest Brier score at": 0.17427378501542184,
+    "confidence there": 0.9969976211382203
+   },
+   {
+    "evidence": 1904.3885141941819,
+    "novelty": -0.6122791417761387,
+    "ideal": 0.4686072270827366,
+    "chosen": 0.8741565183758571,
+    "accuracy": 0.989251240827015,
+    "images": 32841,
+    "confidence": 0.9869875472107276,
+    "lowest Brier score at": 0.8279985839805784,
+    "confidence there": 0.9874756180040937
+   },
+   {
+    "evidence": 1539.8860555936924,
+    "novelty": -0.37707535492455324,
+    "ideal": 1.1141101249939083,
+    "chosen": 1.2917244573386613,
+    "accuracy": 0.9638075206484379,
+    "images": 38986,
+    "confidence": 0.962493779693161,
+    "lowest Brier score at": 1.7545201524084995,
+    "confidence there": 0.9599953452887408
+   },
+   {
+    "evidence": 1080.0556890707035,
+    "novelty": -0.1268964010154539,
+    "ideal": 1.1767661760447423,
+    "chosen": 1.951392671338273,
+    "accuracy": 0.8859481988687109,
+    "images": 33590,
+    "confidence": 0.8798689916985635,
+    "lowest Brier score at": 2.1950373759114385,
+    "confidence there": 0.8781524593449612
+   },
+   {
+    "evidence": 679.2486038869852,
+    "novelty": 0.1254455757195191,
+    "ideal": 1.0010896950981245,
+    "chosen": 2.966313384948943,
+    "accuracy": 0.7236457437661221,
+    "images": 34890,
+    "confidence": 0.7057882168919382,
+    "lowest Brier score at": 1.7400241106119612,
+    "confidence there": 0.7167190852966918
+   },
+   {
+    "evidence": 491.6192082670293,
+    "novelty": 0.3626605565346213,
+    "ideal": 0.4834564040510856,
+    "chosen": 4.435855648546107,
+    "accuracy": 0.583799588492221,
+    "images": 27703,
+    "confidence": 0.5480817771354256,
+    "lowest Brier score at": 0.8486751726903881,
+    "confidence there": 0.5801304679048098
+   },
+   {
+    "evidence": 427.74601180844087,
+    "novelty": 0.5922815506830929,
+    "ideal": 0.0,
+    "chosen": 6.6126371887269855,
+    "accuracy": 0.50893883951908,
+    "images": 9565,
+    "confidence": 0.4524347671666996,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.5064284661024872
+   },
+   {
+    "evidence": 428.2193979172599,
+    "novelty": 0.8416535590160674,
+    "ideal": 2.4311995239579427,
+    "chosen": 10.106579221637826,
+    "accuracy": 0.45749513303049966,
+    "images": 1541,
+    "confidence": 0.40571143793676995,
+    "lowest Brier score at": 0.7099475576644131,
+    "confidence there": 0.47202952768488776
+   }
+  ],
+  "severity 3": [
+   {
+    "evidence": 2213.665754419566,
+    "novelty": -0.8300242578617135,
+    "ideal": 0.0,
+    "chosen": 0.6125945108348649,
+    "accuracy": 0.9979832454235185,
+    "images": 6446,
+    "confidence": 0.9949066316709175,
+    "lowest Brier score at": 0.015377602492083198,
+    "confidence there": 0.9977015392558124
+   },
+   {
+    "evidence": 1892.593840746025,
+    "novelty": -0.6090924133580654,
+    "ideal": 0.6967504449841156,
+    "chosen": 0.879964523104135,
+    "accuracy": 0.9883560292086047,
+    "images": 25335,
+    "confidence": 0.9871816554770592,
+    "lowest Brier score at": 0.9602811306992097,
+    "confidence there": 0.987051242033006
+   },
+   {
+    "evidence": 1536.964677452019,
+    "novelty": -0.3745830237643306,
+    "ideal": 1.2306477126471576,
+    "chosen": 1.2965652981269917,
+    "accuracy": 0.9649553635917141,
+    "images": 34613,
+    "confidence": 0.9643228422152211,
+    "lowest Brier score at": 1.9122851024532326,
+    "confidence there": 0.9608937793554649
+   },
+   {
+    "evidence": 1111.3298612939664,
+    "novelty": -0.12534718239415277,
+    "ideal": 2.8372891989130657,
+    "chosen": 1.9580472305623309,
+    "accuracy": 0.8830609439437911,
+    "images": 32735,
+    "confidence": 0.8894506196468267,
+    "lowest Brier score at": 3.844981624794903,
+    "confidence there": 0.8757678624420413
+   },
+   {
+    "evidence": 703.2263625163097,
+    "novelty": 0.12823178984900133,
+    "ideal": 2.8431958782869327,
+    "chosen": 2.9781705545017387,
+    "accuracy": 0.7213503599304962,
+    "images": 36257,
+    "confidence": 0.7202606744420672,
+    "lowest Brier score at": 3.370033951019009,
+    "confidence there": 0.7168042482931382
+   },
+   {
+    "evidence": 504.5105209758534,
+    "novelty": 0.36687632898381356,
+    "ideal": 3.2590619874840705,
+    "chosen": 4.4571541489691775,
+    "accuracy": 0.5728877954594999,
+    "images": 32111,
+    "confidence": 0.5628473283698258,
+    "lowest Brier score at": 3.186674695075391,
+    "confidence there": 0.5735185883388181
+   },
+   {
+    "evidence": 450.57078176461164,
+    "novelty": 0.6042615997710578,
+    "ideal": 5.477810433851443,
+    "chosen": 6.662648381187479,
+    "accuracy": 0.4751839858698852,
+    "images": 16985,
+    "confidence": 0.4666373807696426,
+    "lowest Brier score at": 3.9569360266970857,
+    "confidence there": 0.48636862202021
+   },
+   {
+    "evidence": 469.5906126099188,
+    "novelty": 0.8405434697996581,
+    "ideal": 10.102645680846742,
+    "chosen": 10.21000268247583,
+    "accuracy": 0.3997816593886463,
+    "images": 4580,
+    "confidence": 0.3982537447466397,
+    "lowest Brier score at": 3.1476162592602095,
+    "confidence there": 0.4400491914686801
+   },
+   {
+    "evidence": 429.4840945070639,
+    "novelty": 1.0900753182813157,
+    "ideal": 8.885941838570254,
+    "chosen": 15.288004779462543,
+    "accuracy": 0.3652892561983471,
+    "images": 605,
+    "confidence": 0.33549376167096745,
+    "lowest Brier score at": 0.4854191286501259,
+    "confidence there": 0.41790365169779525
+   }
+  ],
+  "severity 4": [
+   {
+    "evidence": 2185.6371697092845,
+    "novelty": -0.8265444986287533,
+    "ideal": 0.3292633644993316,
+    "chosen": 0.6171147438500253,
+    "accuracy": 0.9960629921259843,
+    "images": 4064,
+    "confidence": 0.9945783379698185,
+    "lowest Brier score at": 0.3652491083664145,
+    "confidence there": 0.9959079457604979
+   },
+   {
+    "evidence": 1873.2279335062497,
+    "novelty": -0.6073743288306364,
+    "ideal": 0.8452612110581752,
+    "chosen": 0.8777889484374378,
+    "accuracy": 0.9872016416459661,
+    "images": 18518,
+    "confidence": 0.9867769703828771,
+    "lowest Brier score at": 1.1783071217105323,
+    "confidence there": 0.9855406947371745
+   },
+   {
+    "evidence": 1526.7389021165375,
+    "novelty": -0.3723547904426389,
+    "ideal": 2.266333774734244,
+    "chosen": 1.301252043870386,
+    "accuracy": 0.9588020247469067,
+    "images": 28448,
+    "confidence": 0.9643334330660152,
+    "lowest Brier score at": 3.0421447681008336,
+    "confidence there": 0.9542312696554636
+   },
+   {
+    "evidence": 1121.5238022183255,
+    "novelty": -0.12378624251687713,
+    "ideal": 4.665354436110567,
+    "chosen": 1.9609224384042068,
+    "accuracy": 0.87488805598859,
+    "images": 30149,
+    "confidence": 0.8943871002047052,
+    "lowest Brier score at": 5.5957882384404245,
+    "confidence there": 0.8684312145088631
+   },
+   {
+    "evidence": 724.7328079887754,
+    "novelty": 0.12900215175288757,
+    "ideal": 5.745935565423776,
+    "chosen": 2.9828726781786403,
+    "accuracy": 0.7128478389579633,
+    "images": 35469,
+    "confidence": 0.7356524792604308,
+    "lowest Brier score at": 6.138745081594913,
+    "confidence there": 0.7097980066048997
+   },
+   {
+    "evidence": 518.0096387088581,
+    "novelty": 0.36996922831628387,
+    "ideal": 7.28812364634279,
+    "chosen": 4.477580196270616,
+    "accuracy": 0.5588518099547511,
+    "images": 35360,
+    "confidence": 0.5806845100657434,
+    "lowest Brier score at": 6.946027476379055,
+    "confidence there": 0.5613603331612937
+   },
+   {
+    "evidence": 464.9222902132901,
+    "novelty": 0.6127343442670654,
+    "ideal": 10.478021295408944,
+    "chosen": 6.723789501638301,
+    "accuracy": 0.46401760289930105,
+    "images": 23178,
+    "confidence": 0.48720948320324864,
+    "lowest Brier score at": 8.384705161276097,
+    "confidence there": 0.47672622804963066
+   },
+   {
+    "evidence": 451.8340978232102,
+    "novelty": 0.8555112826857603,
+    "ideal": 16.35680163401061,
+    "chosen": 10.138223922599847,
+    "accuracy": 0.3738214558736091,
+    "images": 11773,
+    "confidence": 0.400863137904288,
+    "lowest Brier score at": 9.949229586353933,
+    "confidence there": 0.40267528770595706
+   },
+   {
+    "evidence": 446.0249528860718,
+    "novelty": 1.0822981865494072,
+    "ideal": 13.062424966308678,
+    "chosen": 15.28823727710611,
+    "accuracy": 0.34061793519216277,
+    "images": 2654,
+    "confidence": 0.33072447505097025,
+    "lowest Brier score at": 5.954369636868386,
+    "confidence there": 0.37298353614173146
+   }
+  ],
+  "severity 5": [
+   {
+    "evidence": 2075.4511736311083,
+    "novelty": -0.8264709857131165,
+    "ideal": 0.10647298437190779,
+    "chosen": 0.6195679972920469,
+    "accuracy": 0.996474217717056,
+    "images": 2269,
+    "confidence": 0.993900592228116,
+    "lowest Brier score at": 0.28106032005062886,
+    "confidence there": 0.9956820878913737
+   },
+   {
+    "evidence": 1841.2122960435395,
+    "novelty": -0.6028589018191899,
+    "ideal": 1.4731263932198315,
+    "chosen": 0.8857107347599696,
+    "accuracy": 0.9834042198315404,
+    "images": 11991,
+    "confidence": 0.9861065145291209,
+    "lowest Brier score at": 1.9982016160338685,
+    "confidence there": 0.980771622181777
+   },
+   {
+    "evidence": 1505.085331271929,
+    "novelty": -0.36916011088499684,
+    "ideal": 3.6598930725973213,
+    "chosen": 1.3040206130405554,
+    "accuracy": 0.9493938280675973,
+    "images": 21776,
+    "confidence": 0.9632251849162744,
+    "lowest Brier score at": 4.514597340640688,
+    "confidence there": 0.9444251716568224
+   },
+   {
+    "evidence": 1114.931450192153,
+    "novelty": -0.12152478563891357,
+    "ideal": 7.116239052225305,
+    "chosen": 1.9735391610606334,
+    "accuracy": 0.8583935466605498,
+    "images": 26157,
+    "confidence": 0.8947070408748443,
+    "lowest Brier score at": 8.121938605743006,
+    "confidence there": 0.851757676602917
+   },
+   {
+    "evidence": 721.2193217552104,
+    "novelty": 0.13139569456058178,
+    "ideal": 8.75632449344195,
+    "chosen": 2.9892519238081263,
+    "accuracy": 0.6928549894482966,
+    "images": 33170,
+    "confidence": 0.7382694027476541,
+    "lowest Brier score at": 9.419514161844749,
+    "confidence there": 0.6881816012719427
+   },
+   {
+    "evidence": 511.05833103971247,
+    "novelty": 0.3713175828794862,
+    "ideal": 10.699518530192455,
+    "chosen": 4.484112528143905,
+    "accuracy": 0.5349367836147424,
+    "images": 37253,
+    "confidence": 0.5801655456042235,
+    "lowest Brier score at": 10.342757810712888,
+    "confidence there": 0.5372311927009095
+   },
+   {
+    "evidence": 475.14147986300014,
+    "novelty": 0.6161292470755141,
+    "ideal": 16.75028462209549,
+    "chosen": 6.7355108754499895,
+    "accuracy": 0.44816832464866574,
+    "images": 25332,
+    "confidence": 0.505235349216687,
+    "lowest Brier score at": 14.64612994658675,
+    "confidence there": 0.45856160996511464
+   },
+   {
+    "evidence": 436.9014077092572,
+    "novelty": 0.8709711860205335,
+    "ideal": 27.3074379191819,
+    "chosen": 10.364725854912637,
+    "accuracy": 0.34928331645974314,
+    "images": 18767,
+    "confidence": 0.4160160106102652,
+    "lowest Brier score at": 22.41819265026679,
+    "confidence there": 0.3651089450615712
+   },
+   {
+    "evidence": 391.2463940380987,
+    "novelty": 1.1037165638362076,
+    "ideal": 38.64925486531454,
+    "chosen": 15.476707658418706,
+    "accuracy": 0.26207785037268794,
+    "images": 10867,
+    "confidence": 0.3187258158025386,
+    "lowest Brier score at": 27.650339365233336,
+    "confidence there": 0.2846022230652379
+   },
+   {
+    "evidence": 350.0883456119641,
+    "novelty": 1.325850650824855,
+    "ideal": 29.334199228180854,
+    "chosen": 22.48664547571306,
+    "accuracy": 0.24325560128029264,
+    "images": 2187,
+    "confidence": 0.25661034156147566,
+    "lowest Brier score at": 16.485090235609324,
+    "confidence there": 0.2740771461878356
+   }
+  ],
+  "all": [
+   {
+    "evidence": 2519.060084774676,
+    "novelty": -1.0477336774822807,
+    "ideal": 0.0,
+    "chosen": 0.44164747261224363,
+    "accuracy": 1.0,
+    "images": 2353,
+    "confidence": 0.9976053563238969,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9995429443253969
+   },
+   {
+    "evidence": 2235.3936238554725,
+    "novelty": -0.8343330482747158,
+    "ideal": 0.06425174664796032,
+    "chosen": 0.6116521804896027,
+    "accuracy": 0.9974622709306504,
+    "images": 44528,
+    "confidence": 0.9949033026654155,
+    "lowest Brier score at": 0.15814887860580215,
+    "confidence there": 0.9970654324066294
+   },
+   {
+    "evidence": 1918.3086642199758,
+    "novelty": -0.6124304995593213,
+    "ideal": 0.5122621823599502,
+    "chosen": 0.8726119793493842,
+    "accuracy": 0.9891314117411174,
+    "images": 144637,
+    "confidence": 0.9871001682181013,
+    "lowest Brier score at": 0.8074635537660516,
+    "confidence there": 0.9876834392636747
+   },
+   {
+    "evidence": 1539.7645322284861,
+    "novelty": -0.3759690461903921,
+    "ideal": 1.3792768005655602,
+    "chosen": 1.2929806402542254,
+    "accuracy": 0.962689991559078,
+    "images": 176521,
+    "confidence": 0.9629559023333628,
+    "lowest Brier score at": 2.0448880766533044,
+    "confidence there": 0.9587421274024832
+   },
+   {
+    "evidence": 1094.2323030848893,
+    "novelty": -0.1253540320841951,
+    "ideal": 2.7155729666698902,
+    "chosen": 1.9571559391937443,
+    "accuracy": 0.878941827440995,
+    "images": 163376,
+    "confidence": 0.8844920140312379,
+    "lowest Brier score at": 3.5017603166995244,
+    "confidence there": 0.8731739905241495
+   },
+   {
+    "evidence": 698.7952385352332,
+    "novelty": 0.12715577258247396,
+    "ideal": 3.039362503386121,
+    "chosen": 2.974884048997183,
+    "accuracy": 0.7179188923646794,
+    "images": 177098,
+    "confidence": 0.7185496951316526,
+    "lowest Brier score at": 3.497052330224165,
+    "confidence there": 0.7139878061545899
+   },
+   {
+    "evidence": 504.413486484547,
+    "novelty": 0.3664264541877421,
+    "ideal": 4.238156499345893,
+    "chosen": 4.458663578595318,
+    "accuracy": 0.5680807301709732,
+    "images": 155580,
+    "confidence": 0.5662949999912105,
+    "lowest Brier score at": 4.0684994856893315,
+    "confidence there": 0.5694963684685225
+   },
+   {
+    "evidence": 457.68834949605497,
+    "novelty": 0.6078483862282829,
+    "ideal": 8.188638316660713,
+    "chosen": 6.691117890797047,
+    "accuracy": 0.47345444651933566,
+    "images": 80861,
+    "confidence": 0.48287546895337025,
+    "lowest Brier score at": 6.4607428170854595,
+    "confidence there": 0.48493584992075234
+   },
+   {
+    "evidence": 444.92804198543615,
+    "novelty": 0.8606053045614734,
+    "ideal": 18.69490401722711,
+    "chosen": 10.249985172918649,
+    "accuracy": 0.37251048913909396,
+    "images": 37658,
+    "confidence": 0.409255187866263,
+    "lowest Brier score at": 12.900462220025103,
+    "confidence there": 0.3970250168021437
+   },
+   {
+    "evidence": 403.2049561691337,
+    "novelty": 1.0992479093258198,
+    "ideal": 27.875000128735998,
+    "chosen": 15.401149928148588,
+    "accuracy": 0.28813675213675216,
+    "images": 14625,
+    "confidence": 0.3236337377596361,
+    "lowest Brier score at": 17.651942955558646,
+    "confidence there": 0.3169983716942905
+   },
+   {
+    "evidence": 354.06409660282367,
+    "novelty": 1.32575497461587,
+    "ideal": 20.158549244383575,
+    "chosen": 22.42148438144624,
+    "accuracy": 0.2686335403726708,
+    "images": 2576,
+    "confidence": 0.26128820468375136,
+    "lowest Brier score at": 11.026523654996726,
+    "confidence there": 0.29816548977735047
+   }
+  ]
+ },
+ "novelty at equal evidence": [
+  [
+   {
+    "evidence": 47.207651928273116,
+    "novelty": 0.21607364488163594,
+    "ideal": 6.435274452151382,
+    "chosen": 0.8,
+    "accuracy": 0.3256113256113256,
+    "images": 3885,
+    "confidence": 0.55193241448187,
+    "lowest Brier score at": 5.798889597879604,
+    "confidence there": 0.33906280337143907
+   },
+   {
+    "evidence": 47.36289002407116,
+    "novelty": 0.4589235525487166,
+    "ideal": 9.297298126963167,
+    "chosen": 0.8,
+    "accuracy": 0.26898326898326896,
+    "images": 3885,
+    "confidence": 0.5235125884250338,
+    "lowest Brier score at": 8.07291569020412,
+    "confidence there": 0.28492453000857404
+   },
+   {
+    "evidence": 48.2119652329162,
+    "novelty": 0.8714862315926075,
+    "ideal": 16.657291214802207,
+    "chosen": 0.8,
+    "accuracy": 0.21035015447991762,
+    "images": 3884,
+    "confidence": 0.5155652033896254,
+    "lowest Brier score at": 14.731765172489343,
+    "confidence there": 0.2211169408171705
+   }
+  ],
+  [
+   {
+    "evidence": 92.23161834084235,
+    "novelty": 0.19321567629742128,
+    "ideal": 10.271823328975737,
+    "chosen": 0.8,
+    "accuracy": 0.41734274575914027,
+    "images": 18982,
+    "confidence": 0.7134729033819132,
+    "lowest Brier score at": 9.423739344935624,
+    "confidence there": 0.4315772751934648
+   },
+   {
+    "evidence": 91.02137090319142,
+    "novelty": 0.4491913577388721,
+    "ideal": 13.385007771294301,
+    "chosen": 0.8,
+    "accuracy": 0.34908592803329647,
+    "images": 18981,
+    "confidence": 0.6608512942773915,
+    "lowest Brier score at": 11.836164446076419,
+    "confidence there": 0.367246841713795
+   },
+   {
+    "evidence": 90.56704357162658,
+    "novelty": 0.8348576164265703,
+    "ideal": 23.928843686628273,
+    "chosen": 0.8,
+    "accuracy": 0.26336863178968445,
+    "images": 18981,
+    "confidence": 0.6402338109474088,
+    "lowest Brier score at": 21.177068347838535,
+    "confidence there": 0.2780616279059321
+   }
+  ],
+  [
+   {
+    "evidence": 181.875844287144,
+    "novelty": 0.09948632348202753,
+    "ideal": 12.015619767024624,
+    "chosen": 0.8,
+    "accuracy": 0.5750131637571388,
+    "images": 49378,
+    "confidence": 0.8542470218097322,
+    "lowest Brier score at": 11.370506275437998,
+    "confidence there": 0.5852691589580423
+   },
+   {
+    "evidence": 174.8482648682712,
+    "novelty": 0.3827435331292892,
+    "ideal": 16.891269505105658,
+    "chosen": 0.8,
+    "accuracy": 0.4726396370853416,
+    "images": 49378,
+    "confidence": 0.7974752771388505,
+    "lowest Brier score at": 15.523628354014377,
+    "confidence there": 0.4878687651787005
+   },
+   {
+    "evidence": 173.2663543002857,
+    "novelty": 0.7642741326640964,
+    "ideal": 28.157751812085188,
+    "chosen": 0.8,
+    "accuracy": 0.3665471778358345,
+    "images": 49377,
+    "confidence": 0.7627744436381015,
+    "lowest Brier score at": 25.770500361812864,
+    "confidence there": 0.3810943402026874
+   }
+  ],
+  [
+   {
+    "evidence": 370.67340413452496,
+    "novelty": -0.16204825703815645,
+    "ideal": 8.423417195117775,
+    "chosen": 0.8,
+    "accuracy": 0.8180943214629451,
+    "images": 80003,
+    "confidence": 0.9637529319938944,
+    "lowest Brier score at": 8.358425244074008,
+    "confidence there": 0.8191231661443104
+   },
+   {
+    "evidence": 341.43695205795785,
+    "novelty": 0.18308820151985966,
+    "ideal": 14.149146763262715,
+    "chosen": 0.8,
+    "accuracy": 0.6945076373090673,
+    "images": 80002,
+    "confidence": 0.9222098578743051,
+    "lowest Brier score at": 13.571047281724963,
+    "confidence there": 0.7016724987398321
+   },
+   {
+    "evidence": 327.89611899216624,
+    "novelty": 0.5866496403992425,
+    "ideal": 26.078560740030582,
+    "chosen": 0.8,
+    "accuracy": 0.5511237219069524,
+    "images": 80002,
+    "confidence": 0.8888665756731607,
+    "lowest Brier score at": 24.84004491741354,
+    "confidence there": 0.560705364768641
+   }
+  ],
+  [
+   {
+    "evidence": 748.100285220787,
+    "novelty": -0.5660468099114316,
+    "ideal": 1.8990839052448505,
+    "chosen": 0.8,
+    "accuracy": 0.977385916406243,
+    "images": 111037,
+    "confidence": 0.9903283314252894,
+    "lowest Brier score at": 2.006282859361512,
+    "confidence there": 0.976144343351378
+   },
+   {
+    "evidence": 687.4885081128541,
+    "novelty": -0.24735610779036554,
+    "ideal": 4.515764687667972,
+    "chosen": 0.8,
+    "accuracy": 0.9431540837738772,
+    "images": 111037,
+    "confidence": 0.9888969422313711,
+    "lowest Brier score at": 4.712146464651728,
+    "confidence there": 0.9408713630422175
+   },
+   {
+    "evidence": 633.0909587317212,
+    "novelty": 0.1744779860908032,
+    "ideal": 11.29703337891074,
+    "chosen": 0.8,
+    "accuracy": 0.8516530525860749,
+    "images": 111037,
+    "confidence": 0.9759515350661252,
+    "lowest Brier score at": 11.36286009322752,
+    "confidence there": 0.8509873992397046
+   }
+  ],
+  [
+   {
+    "evidence": 1296.4867623826242,
+    "novelty": -0.7703138023809206,
+    "ideal": 0.22022086695322962,
+    "chosen": 0.8,
+    "accuracy": 0.9984489586941135,
+    "images": 66407,
+    "confidence": 0.9943917490280572,
+    "lowest Brier score at": 0.24778296667539318,
+    "confidence there": 0.9982552237752738
+   },
+   {
+    "evidence": 1244.4493156524782,
+    "novelty": -0.5345063494277431,
+    "ideal": 0.632937895226371,
+    "chosen": 0.8,
+    "accuracy": 0.9953769933892511,
+    "images": 66407,
+    "confidence": 0.9941649000691396,
+    "lowest Brier score at": 0.6790412431475663,
+    "confidence there": 0.9950421601661039
+   },
+   {
+    "evidence": 1186.2320190565283,
+    "novelty": -0.22518433406647942,
+    "ideal": 1.6424948190418658,
+    "chosen": 0.8,
+    "accuracy": 0.9873055551372596,
+    "images": 66407,
+    "confidence": 0.9936422794722588,
+    "lowest Brier score at": 1.7376847129266046,
+    "confidence there": 0.9865953710402976
+   }
+  ],
+  [
+   {
+    "evidence": 2118.2810091862493,
+    "novelty": -0.8325281504316262,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 3372,
+    "confidence": 0.9966032147356002,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.999999957375981
+   },
+   {
+    "evidence": 2143.0937791689057,
+    "novelty": -0.6271838907457331,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 3372,
+    "confidence": 0.9966393813251778,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9999999578312591
+   },
+   {
+    "evidence": 2179.726914917866,
+    "novelty": -0.3797738167711311,
+    "ideal": 0.0,
+    "chosen": 0.8,
+    "accuracy": 1.0,
+    "images": 3372,
+    "confidence": 0.9966879545775618,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9999999584424095
+   }
+  ]
+ ],
+ "evidence at equal novelty": [
+  [
+   {
+    "evidence": 1565.5265315411225,
+    "novelty": -0.8270865898283956,
+    "ideal": 0.4793391101222028,
+    "chosen": 0.609342206661854,
+    "accuracy": 0.993734420265445,
+    "images": 14843,
+    "confidence": 0.9927450751404873,
+    "lowest Brier score at": 0.4675782157921567,
+    "confidence there": 0.9938023240493569
+   },
+   {
+    "evidence": 2232.3824151285403,
+    "novelty": -0.8341802921584616,
+    "ideal": 0.0,
+    "chosen": 0.6052091590901058,
+    "accuracy": 0.9987199353230479,
+    "images": 14843,
+    "confidence": 0.9950092615368377,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9977645593515512
+   },
+   {
+    "evidence": 3196.2700153017754,
+    "novelty": -0.8417327613694667,
+    "ideal": 0.0,
+    "chosen": 0.6205078106870899,
+    "accuracy": 0.9999326236356286,
+    "images": 14842,
+    "confidence": 0.9969557095933218,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9989269315759132
+   }
+  ],
+  [
+   {
+    "evidence": 1303.9931206071103,
+    "novelty": -0.599725764097137,
+    "ideal": 1.2334843698642883,
+    "chosen": 0.8688096319744887,
+    "accuracy": 0.9771638354800573,
+    "images": 48213,
+    "confidence": 0.9793521234571705,
+    "lowest Brier score at": 1.3510171926031087,
+    "confidence there": 0.976365074163133
+   },
+   {
+    "evidence": 1921.3072383123706,
+    "novelty": -0.614234783220843,
+    "ideal": 0.1367966000527872,
+    "chosen": 0.869606818039325,
+    "accuracy": 0.9922218534804613,
+    "images": 48212,
+    "confidence": 0.9885061857701832,
+    "lowest Brier score at": 0.18390921436925353,
+    "confidence there": 0.9920024910164172
+   },
+   {
+    "evidence": 2817.648557712895,
+    "novelty": -0.6233312148781008,
+    "ideal": 0.0,
+    "chosen": 0.8794597913692196,
+    "accuracy": 0.9980087944909981,
+    "images": 48212,
+    "confidence": 0.9934423561347568,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9964708955736313
+   }
+  ],
+  [
+   {
+    "evidence": 987.8414511795005,
+    "novelty": -0.3599312998839018,
+    "ideal": 3.091064118285598,
+    "chosen": 1.283887243183776,
+    "accuracy": 0.921772233646607,
+    "images": 58841,
+    "confidence": 0.9366986905387225,
+    "lowest Brier score at": 3.193112060728864,
+    "confidence there": 0.9209308350500034
+   },
+   {
+    "evidence": 1558.099668019349,
+    "novelty": -0.37737998576349824,
+    "ideal": 0.5190445433650097,
+    "chosen": 1.3036119525269465,
+    "accuracy": 0.9731985044187628,
+    "images": 58840,
+    "confidence": 0.9685223648713962,
+    "lowest Brier score at": 0.6571712199847043,
+    "confidence there": 0.9724247123865926
+   },
+   {
+    "evidence": 2371.8309408301643,
+    "novelty": -0.39059612548914513,
+    "ideal": 0.0,
+    "chosen": 1.2915193027055005,
+    "accuracy": 0.9930999320190347,
+    "images": 58840,
+    "confidence": 0.983647097837621,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.9887313854665275
+   }
+  ],
+  [
+   {
+    "evidence": 628.3075671044983,
+    "novelty": -0.10558257679913838,
+    "ideal": 4.680413056188541,
+    "chosen": 1.9330109013543053,
+    "accuracy": 0.769294331515452,
+    "images": 54459,
+    "confidence": 0.7979870688230276,
+    "lowest Brier score at": 4.600436286568632,
+    "confidence there": 0.7700945479153339
+   },
+   {
+    "evidence": 1142.4115837150275,
+    "novelty": -0.12761586392962626,
+    "ideal": 2.4224759769654036,
+    "chosen": 1.9684253347655443,
+    "accuracy": 0.9018344075359445,
+    "images": 54459,
+    "confidence": 0.9047627049584127,
+    "lowest Brier score at": 2.6556267081954723,
+    "confidence there": 0.9002289980320529
+   },
+   {
+    "evidence": 1825.314849639395,
+    "novelty": -0.14286397704909595,
+    "ideal": 0.0,
+    "chosen": 1.9702579752556377,
+    "accuracy": 0.9656983363325866,
+    "images": 54458,
+    "confidence": 0.9507274845569813,
+    "lowest Brier score at": 1.0000560585462032e-05,
+    "confidence there": 0.960236365587359
+   }
+  ],
+  [
+   {
+    "evidence": 347.7671813006574,
+    "novelty": 0.14457030893152092,
+    "ideal": 4.128227432315228,
+    "chosen": 2.927802199580708,
+    "accuracy": 0.5480663357782934,
+    "images": 59033,
+    "confidence": 0.5622216334684101,
+    "lowest Brier score at": 3.8029674005059304,
+    "confidence there": 0.5517841317824704
+   },
+   {
+    "evidence": 740.403117221896,
+    "novelty": 0.12668871528833525,
+    "ideal": 3.3801687214332268,
+    "chosen": 2.980110750704848,
+    "accuracy": 0.7308115799637491,
+    "images": 59033,
+    "confidence": 0.7340306631335087,
+    "lowest Brier score at": 3.7244845341754877,
+    "confidence there": 0.7280157084335857
+   },
+   {
+    "evidence": 1325.2496122068155,
+    "novelty": 0.11020800643786757,
+    "ideal": 0.3648849321435705,
+    "chosen": 3.017422307402685,
+    "accuracy": 0.8748814202466458,
+    "images": 59032,
+    "confidence": 0.859399174737843,
+    "lowest Brier score at": 1.4456724989691656,
+    "confidence there": 0.8685257202624214
+   }
+  ],
+  [
+   {
+    "evidence": 244.58396667046347,
+    "novelty": 0.3734241682425503,
+    "ideal": 4.617865823025564,
+    "chosen": 4.343206277944647,
+    "accuracy": 0.4132472040107983,
+    "images": 51860,
+    "confidence": 0.41603440972054434,
+    "lowest Brier score at": 4.024945279186904,
+    "confidence there": 0.41959644510579003
+   },
+   {
+    "evidence": 525.2509567278682,
+    "novelty": 0.36734981877988615,
+    "ideal": 4.866448210567471,
+    "chosen": 4.455995720510086,
+    "accuracy": 0.5562861550327806,
+    "images": 51860,
+    "confidence": 0.5593777801004013,
+    "lowest Brier score at": 4.238917628800511,
+    "confidence there": 0.5613181962742935
+   },
+   {
+    "evidence": 998.9994130526411,
+    "novelty": 0.3585053755407898,
+    "ideal": 2.759586356498755,
+    "chosen": 4.5799305484314585,
+    "accuracy": 0.7347088314693405,
+    "images": 51860,
+    "confidence": 0.7234728101526856,
+    "lowest Brier score at": 3.911943746162371,
+    "confidence there": 0.7276152825804847
+   }
+  ],
+  [
+   {
+    "evidence": 228.41127114544702,
+    "novelty": 0.6068148366057078,
+    "ideal": 6.523574314252558,
+    "chosen": 6.396755440068444,
+    "accuracy": 0.3495585070861468,
+    "images": 26954,
+    "confidence": 0.3497819949283514,
+    "lowest Brier score at": 5.024795831269376,
+    "confidence there": 0.36252756120040064
+   },
+   {
+    "evidence": 470.706646637303,
+    "novelty": 0.6089444739347821,
+    "ideal": 9.059623756636805,
+    "chosen": 6.6399251207195,
+    "accuracy": 0.45744601914372635,
+    "images": 26954,
+    "confidence": 0.47257122451249445,
+    "lowest Brier score at": 7.144269104500695,
+    "confidence there": 0.4699999318912131
+   },
+   {
+    "evidence": 891.7691791368312,
+    "novelty": 0.6077858458240943,
+    "ideal": 9.57454435841311,
+    "chosen": 7.05300131919486,
+    "accuracy": 0.6133640040069751,
+    "images": 26953,
+    "confidence": 0.6262785077071167,
+    "lowest Brier score at": 9.746089745973462,
+    "confidence there": 0.6124776369276912
+   }
+  ],
+  [
+   {
+    "evidence": 226.38219537177153,
+    "novelty": 0.8641291326007586,
+    "ideal": 9.589393180745972,
+    "chosen": 9.527916632934573,
+    "accuracy": 0.29976897952680637,
+    "images": 12553,
+    "confidence": 0.29910514829983953,
+    "lowest Brier score at": 7.755311185033123,
+    "confidence there": 0.3114034689156208
+   },
+   {
+    "evidence": 457.59265016282984,
+    "novelty": 0.8601347723539384,
+    "ideal": 20.668526787384447,
+    "chosen": 9.958765326108955,
+    "accuracy": 0.35768342228949257,
+    "images": 12553,
+    "confidence": 0.4049709607297545,
+    "lowest Brier score at": 14.427741752070295,
+    "confidence there": 0.3841649023325656
+   },
+   {
+    "evidence": 850.2965857154455,
+    "novelty": 0.8575517654779841,
+    "ideal": 28.83048262231176,
+    "chosen": 11.34931863795617,
+    "accuracy": 0.4600860420650096,
+    "images": 12552,
+    "confidence": 0.5236985713845793,
+    "lowest Brier score at": 22.143417336653528,
+    "confidence there": 0.482129171545605
+   }
+  ],
+  [
+   {
+    "evidence": 204.25555338444553,
+    "novelty": 1.1024552919192192,
+    "ideal": 14.043733348994925,
+    "chosen": 13.66232502715919,
+    "accuracy": 0.23917948717948717,
+    "images": 4875,
+    "confidence": 0.24083782697960626,
+    "lowest Brier score at": 10.104358291289033,
+    "confidence there": 0.2563565026939682
+   },
+   {
+    "evidence": 412.7703719849509,
+    "novelty": 1.099508025340545,
+    "ideal": 27.443893005463117,
+    "chosen": 14.984834707805367,
+    "accuracy": 0.28225641025641024,
+    "images": 4875,
+    "confidence": 0.3198604703018084,
+    "lowest Brier score at": 17.69156794508354,
+    "confidence there": 0.3121008824119033
+   },
+   {
+    "evidence": 777.4906867155837,
+    "novelty": 1.0957804107176952,
+    "ideal": 45.458463146190006,
+    "chosen": 17.843616318575574,
+    "accuracy": 0.34297435897435896,
+    "images": 4875,
+    "confidence": 0.41020291599749376,
+    "lowest Brier score at": 31.688966636215483,
+    "confidence there": 0.37278492232141164
+   }
+  ]
+ ]
+}

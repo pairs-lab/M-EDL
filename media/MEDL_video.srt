@@ -1,0 +1,148 @@
+1
+00:00:00,817 --> 00:00:06,017
+M-EDL calibrates the confidence of a trained network for
+every image.
+
+2
+00:00:07,842 --> 00:00:12,917
+Many services accept a label when its confidence is above 90
+percent.
+
+3
+00:00:13,267 --> 00:00:16,867
+Re-EDL classifies this clean truck correctly.
+
+4
+00:00:17,217 --> 00:00:21,792
+We now increase the motion blur, and the network evaluates
+every frame.
+
+5
+00:00:22,142 --> 00:00:27,192
+The label changes to ship, but the confidence returns to 98
+percent.
+
+6
+00:00:28,808 --> 00:00:33,458
+Most evidential networks apply one prior strength to all
+images.
+
+7
+00:00:33,808 --> 00:00:38,708
+Most post-hoc calibration methods return no evidence for
+their confidence.
+
+8
+00:00:39,058 --> 00:00:45,983
+Methods on intermediate layers detect out-of-distribution
+images or train a classifier per layer.
+
+9
+00:00:47,900 --> 00:00:51,850
+The prior strength changes the confidence, but never the
+label.
+
+10
+00:00:52,200 --> 00:00:57,400
+The ideal value makes the confidence equal to the
+probability of a correct label.
+
+11
+00:00:57,750 --> 00:01:02,000
+At the same accuracy, more evidence requires a larger value.
+
+12
+00:01:02,350 --> 00:01:07,850
+On real test images, severe corruption raises the ideal
+value about threefold.
+
+13
+00:01:09,875 --> 00:01:14,450
+M-EDL keeps the trained network frozen and uses its
+evidence.
+
+14
+00:01:14,800 --> 00:01:20,125
+Five intermediate layers compare the image with the training
+images of each class.
+
+15
+00:01:20,475 --> 00:01:25,500
+Together with the output layer, their opinions can also
+correct a wrong label.
+
+16
+00:01:25,850 --> 00:01:31,625
+The novelty of the image, its distance from the training
+images, determines the prior strength.
+
+17
+00:01:31,975 --> 00:01:35,275
+Only eight parameters are learned after training.
+
+18
+00:01:37,192 --> 00:01:42,367
+For the clean truck, all five layers agree with the label,
+and the novelty is low.
+
+19
+00:01:42,717 --> 00:01:47,842
+As the blur increases, the layers support other classes, and
+the novelty rises.
+
+20
+00:01:48,192 --> 00:01:53,417
+The prior strength increases with it, and the wrong label
+stays below the threshold.
+
+21
+00:01:55,317 --> 00:01:59,567
+Next, both methods classify the same 48 photographs.
+
+22
+00:01:59,917 --> 00:02:05,617
+Green labels are correct, red labels are wrong, and faded
+images need manual review.
+
+23
+00:02:05,967 --> 00:02:12,442
+Under strong blur, Re-EDL accepts 19 wrong labels, and M-EDL
+accepts none.
+
+24
+00:02:12,792 --> 00:02:16,117
+Under strong noise, the numbers are 20 and none.
+
+25
+00:02:16,467 --> 00:02:21,517
+In return, M-EDL leaves more images for review, even clean
+ones.
+
+26
+00:02:23,442 --> 00:02:28,942
+House numbers belong to none of the ten classes, so every
+accepted label is wrong.
+
+27
+00:02:29,292 --> 00:02:36,417
+On the entire test set, Re-EDL accepts 49 percent of them,
+and M-EDL 3 percent.
+
+28
+00:02:38,017 --> 00:02:45,967
+On clean images, M-EDL lowers the calibration error from
+5.72 to 2.13 percent.
+
+29
+00:02:46,317 --> 00:02:52,367
+On corrupted images, it decreases from 15.40 to 3.75
+percent.
+
+30
+00:02:52,717 --> 00:02:57,517
+The negative log-likelihood is also the lowest, and more
+labels are correct.
+
+31
+00:02:58,942 --> 00:03:03,367
+M-EDL calibrates a trained network without retraining it.

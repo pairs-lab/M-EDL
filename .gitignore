@@ -1,0 +1,34 @@
+# data, networks, and stored network outputs are large and can be recreated
+data/
+CIFAR-10-C*
+saved_models/
+outputs*/
+*.npz
+*.npy
+*.pt
+*.pth
+*.zip
+
+# build / cache
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# images written by scripts/figure_data.py
+figures/
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+
+# paper sources, notes, and run reports are kept locally
+paper/
+docs/
+
+# narration script written next to the video
+media/*_script.md

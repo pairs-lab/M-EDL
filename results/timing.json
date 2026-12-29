@@ -1,0 +1,12 @@
+{
+ "one pass over the training images and the probes of LATES on cuda, s": 23.279364015999818,
+ "fit on 2500 images and their copies, s": 0.2349729280003885,
+ "network on one image, ms": 6.910586998856161,
+ "network and statistics on one image, ms": 7.95733749964711,
+ "distances on one image, ms": 1.3597575007224805,
+ "opinions and prior strength on one image, ms": 0.054032499974709935,
+ "search of DAC in the training images for one image, ms": 9.660485499807692,
+ "numbers stored for M-EDL": 2470656,
+ "numbers stored for DAC": 70395000,
+ "weights of the network": 15253578
+}
